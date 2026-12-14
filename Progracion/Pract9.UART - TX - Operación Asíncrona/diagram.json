@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "author": "ESTRADA GONZALEZ FERMIN PASCUAL",
+  "editor": "wokwi",
+  "parts": [ { "type": "wokwi-arduino-uno", "id": "uno", "top": -143.4, "left": 105, "attrs": {} } ],
+  "connections": [],
+  "dependencies": {}
+}

@@ -1,0 +1,20 @@
+# Toolchains y herramientas pesadas (no forman parte del codigo del proyecto)
+/mingw64/
+/avrdude/
+/SetupVSPE/
+/USB Drivers/
+
+# Instaladores / ejecutables grandes
+*.exe
+*.msi
+*.iso
+*.lnk
+
+# Cache de compilacion (PlatformIO)
+.pio/
+
+# Basura del sistema / IDE
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
